@@ -8,12 +8,12 @@ A Windows Forms app (C#, .NET Framework 4.8) with a Microsoft SQL Server databas
 
 | Folder | Assignment | Files |
 |---|---|---|
-| [`01_Lab_Task_Variables_IfElse_Loops`](01_Lab_Task_Variables_IfElse_Loops) | Lab Task – Variables, If Else, Loops | `2024-Arid-0241_Lab_Task_Variables_IfElse_Loops.sql`, handwritten copy (PDF) |
-| [`02_Project_Database_Creation`](02_Project_Database_Creation) | Project – Database Creation | `2024-Arid-0241_PersonalFinanceManager_Database.sql` |
-| [`03_Procedures_and_Functions`](03_Procedures_and_Functions) | Project – Procedures & Functions | `2024-Arid-0241_PersonalFinanceManager_Procedures.sql`, `2024-Arid-0241_PersonalFinanceManager_Functions.sql` |
-| [`04_GUI`](04_GUI) | Project – GUI Development & SQL Server Connectivity | `2024-Arid-0241_PersonalFinanceManager_GUI/` (Visual Studio solution) |
+| [`Lab_Task_Variables_IfElse_Loops`](01_Lab_Task_Variables_IfElse_Loops) | Lab Task – Variables, If Else, Loops | `2024-Arid-0241_Lab_Task_Variables_IfElse_Loops.sql`, handwritten copy (PDF) |
+| [`Project_Database_Creation`](02_Project_Database_Creation) | Project – Database Creation | `2024-Arid-0241_PersonalFinanceManager_Database.sql` |
+| [`Procedures_and_Functions`](03_Procedures_and_Functions) | Project – Procedures & Functions | `2024-Arid-0241_PersonalFinanceManager_Procedures.sql`, `2024-Arid-0241_PersonalFinanceManager_Functions.sql` |
+| [`GUI`](04_GUI) | Project – GUI Development & SQL Server Connectivity | `2024-Arid-0241_PersonalFinanceManager_GUI/` (Visual Studio solution) |
 | [`Database`](Database) | Final submission – complete SQL script | `2024-Arid-0241_PersonalFinanceManager_Complete.sql` |
-| [`Docs`](Docs) | ERD, logical diagram, screen designs | |
+
 
 ## 1. Lab Task – Variables + If Else + Loops
 This lab uses the Customers, Products, Orders and OrderDetails tables. The script first creates a `StoreDB` database with sample data, then runs the 10 lab queries: variables, IF / ELSE IF / ELSE, WHILE loops, and loops over query results.
@@ -66,10 +66,6 @@ Both files end with test queries for valid and invalid input. The tests that cha
 
 The script can be run more than once without errors or duplicate data.
 
-## How to run
-1. **Database:** open `Database/2024-Arid-0241_PersonalFinanceManager_Complete.sql` in SQL Server Management Studio and press **F5**.
-2. **Connection string:** open `04_GUI/2024-Arid-0241_PersonalFinanceManager_GUI/PersonalFinanceManager/Data/Db.cs` and set `Data Source` to your SQL Server name. Use `.` for the default instance, or `.\SQLEXPRESS` for SQL Server Express.
-3. **Run:** open `PersonalFinanceManager.sln` in Visual Studio 2019 or 2022 and press **F5**.
-4. **Sign in:** use `Mishaal Amna` / `Mishaal123`, or create a new account.
+
 
 If any function or procedure is missing when the app starts, the app creates it (`Data/DbSetup.cs`).
